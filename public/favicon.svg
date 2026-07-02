@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Claude Code Neon Quest">
+  <rect width="64" height="64" fill="#050714"/>
+  <path d="M10 14h44v36H10z" fill="#071027" stroke="#38e8ff" stroke-width="4"/>
+  <path d="M18 26l8 6-8 6" fill="none" stroke="#ffe66d" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M32 40h14" stroke="#bff9ff" stroke-width="5" stroke-linecap="square"/>
+  <path d="M8 54h48" stroke="#ff4f8b" stroke-width="3"/>
+</svg>

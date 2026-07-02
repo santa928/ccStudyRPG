@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+:root {
+  --color-bg: #050714;
+  --color-panel: #0b1024;
+  --color-line: #38e8ff;
+  --color-accent: #ffe66d;
+  --color-danger: #ff4f8b;
+  --font-readable: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--color-bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  font-family: var(--font-readable);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.pixel-font {
+  font-family: "DotGothic16", "Hiragino Maru Gothic ProN", var(--font-readable);
+  letter-spacing: 0;
+}
+
+.readable-font {
+  font-family: var(--font-readable);
+  letter-spacing: 0;
+}
+
+html[data-font-mode="pixel"] body {
+  font-family: "DotGothic16", "Hiragino Maru Gothic ProN", var(--font-readable);
+}
+
+html[data-font-mode="readable"] body,
+html[data-font-mode="readable"] .pixel-font {
+  font-family: var(--font-readable);
+}
+
+html[data-reduced-motion="true"] *,
+html[data-reduced-motion="true"] *::before,
+html[data-reduced-motion="true"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  scroll-behavior: auto !important;
+  transition-duration: 0.001ms !important;
+}
+
+html[data-reduce-flashes="true"] .flash-effect {
+  animation: none !important;
+  filter: none !important;
+}
+
+.neon-particle {
+  position: absolute;
+  left: var(--particle-left);
+  top: var(--particle-top);
+  width: var(--particle-size);
+  height: var(--particle-size);
+  background: #bff9ff;
+  box-shadow: 0 0 10px #38e8ff, 0 0 18px rgba(255, 230, 109, 0.62);
+  image-rendering: pixelated;
+  opacity: 0.35;
+  animation: neon-particle-drift var(--particle-duration) linear infinite;
+  animation-delay: var(--particle-delay);
+}
+
+@keyframes neon-particle-drift {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.18;
+  }
+
+  45% {
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translate3d(0, -36px, 0);
+    opacity: 0.12;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+  }
+}

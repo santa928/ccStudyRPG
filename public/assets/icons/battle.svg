@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Battle">
+  <rect x="6" y="28" width="10" height="10" fill="#ffe66d"/>
+  <rect x="16" y="18" width="10" height="20" fill="#38e8ff"/>
+  <rect x="26" y="10" width="10" height="28" fill="#ff4f8b"/>
+  <rect x="36" y="22" width="6" height="16" fill="#bff9ff"/>
+  <path d="M6 40h36" stroke="#38e8ff" stroke-width="3"/>
+</svg>

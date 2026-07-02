@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+coverage
+test-results
+playwright-report
+tsconfig.tsbuildinfo
+progress.md
+docs/superpowers/
+.env
+.env.local
+.DS_Store

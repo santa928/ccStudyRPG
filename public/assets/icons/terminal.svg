@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="Terminal">
+  <rect x="4" y="8" width="40" height="32" fill="#071027" stroke="#38e8ff" stroke-width="3"/>
+  <path d="M13 19l7 5-7 5" fill="none" stroke="#ffe66d" stroke-width="4" stroke-linecap="square"/>
+  <path d="M25 31h11" stroke="#bff9ff" stroke-width="4" stroke-linecap="square"/>
+</svg>
